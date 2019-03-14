@@ -1,1 +1,0 @@
-© 2019 **Group 01** - Class **18CLC6** - **Ho Chi Minh City University of Science**
